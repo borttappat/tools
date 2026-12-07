@@ -189,3 +189,21 @@ nix run "github:borttappat/tools?dir=devtunnel#receive"
 ```
 
 See `devtunnel/README.md` for full usage.
+
+---
+
+## gitgot
+
+BishopFox's GitGot, a semi-automated search of public GitHub code and gists
+for secrets. The GitHub token (no scopes needed) lives in a local file, so it
+is saved once and each run is one short command.
+
+```bash
+nix run "github:borttappat/tools?dir=gitgot" -- --set-token
+```
+
+```bash
+nix run "github:borttappat/tools?dir=gitgot" -- -q example.com
+```
+
+See `gitgot/README.md` for full usage.
