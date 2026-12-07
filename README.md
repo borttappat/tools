@@ -230,3 +230,18 @@ nix run "github:borttappat/tools?dir=roadrecon" -- gui
 ```
 
 See `roadrecon/README.md` for full usage.
+
+---
+
+## roadtx
+
+dirkjanm's ROADtools Token eXchange: interactive Entra ID (Azure AD)
+authentication in a real Firefox window, for MFA and Conditional Access
+logins that roadrecon's own flows can't do. Firefox and geckodriver are
+bundled, and the token it writes feeds straight into roadrecon.
+
+```bash
+nix run "github:borttappat/tools?dir=roadtx" -- interactiveauth
+```
+
+See `roadtx/README.md` for full usage.
