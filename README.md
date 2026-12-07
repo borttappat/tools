@@ -207,3 +207,26 @@ nix run "github:borttappat/tools?dir=gitgot" -- -q example.com
 ```
 
 See `gitgot/README.md` for full usage.
+
+---
+
+## roadrecon
+
+dirkjanm's ROADrecon from ROADtools: enumerates an Entra ID (Azure AD)
+tenant into a local database and explores it in a web GUI. Built against
+marshmallow 3, since the nixpkgs package crashes on startup with
+marshmallow 4.
+
+```bash
+nix run "github:borttappat/tools?dir=roadrecon" -- auth --device-code
+```
+
+```bash
+nix run "github:borttappat/tools?dir=roadrecon" -- gather
+```
+
+```bash
+nix run "github:borttappat/tools?dir=roadrecon" -- gui
+```
+
+See `roadrecon/README.md` for full usage.
