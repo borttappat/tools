@@ -171,3 +171,21 @@ programs.cashe.enable = true;
 ```
 
 See `cashe/README.md` for full usage.
+
+---
+
+## devtunnel
+
+Microsoft Dev Tunnels CLI, which nixpkgs does not package, plus `receive`:
+an upload page on this machine, reachable from a Windows browser through a
+temporary tunnel.
+
+```bash
+nix run "github:borttappat/tools?dir=devtunnel" -- --help
+```
+
+```bash
+nix run "github:borttappat/tools?dir=devtunnel#receive"
+```
+
+See `devtunnel/README.md` for full usage.
